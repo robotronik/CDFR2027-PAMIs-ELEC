@@ -1,13 +1,10 @@
-Output: NC Drill Files
-Type  : NC Drill
-From  : PCB Document [PCB_BrainBoard.PcbDoc]
-   Generated File[PCB_BrainBoard-RoundHoles.TXT]
-   Generated File[PCB_BrainBoard-SlotHoles.TXT]
-   Generated File[PCB_BrainBoard.LDP]
-   Generated File[PCB_BrainBoard.DRR]
+Output: Bill of Materials Detailed
+Type  : BOM
+From  : Variant [Variant of PamisBrainBoard JLC] of Project [PamisBrainBoard.PrjPcb]
+   Generated File[Bill of Materials Detailed-PamisBrainBoard(Variant of PamisBrainBoard JLC).xlsx]
 
 
-Files Generated   : 4
+Files Generated   : 1
 Documents Printed : 0
 
-Finished Output Generation At 15:36:30 On 15/11/2026
+Finished Output Generation At 20:23:27 On 06/12/2026

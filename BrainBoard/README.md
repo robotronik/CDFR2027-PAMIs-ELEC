@@ -1,41 +1,56 @@
 # BrainBoard
 
-![ESP32 WROOM S3](https://img.shields.io/badge/ESP32-WROOM%20S3-005f73?style=for-the-badge&logo=esphome) ![KiCad](https://img.shields.io/badge/KiCad-Design-1a73c5?style=for-the-badge&logo=kicad) ![Status](https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge)
+![ESP32-S3](https://img.shields.io/badge/ESP32--S3-WROOM--1-005f73?style=for-the-badge&logo=espressif) ![Altium](https://img.shields.io/badge/Altium-Designer-a5915f?style=for-the-badge&logo=altiumdesigner) ![Status](https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge)
 
-The BrainBoard is the strategy and supervision layer of the robot. It is responsible for high-level decision-making, coordination, and communication with the lower-level actuation and motion systems.
+The BrainBoard is the robot's high-level controller. It runs the strategy, reads the sensors, and sends commands to the [ControlBoard](../ControlBoard/), which drives the motors and actuators.
 
-This board is designed to host the robot's central intelligence and provide the interfaces needed for autonomous behavior, sensor processing, and command orchestration.
+## Features
 
-## Role in the robot
+- **MCU**: ESP32-S3-WROOM-1 (Wi-Fi + BLE)
+- **Power input**: 2S battery (via the ControlBoard connector) or USB-C, selected automatically by a TPS2121 power mux
+- **Power rails**:
+  - 5 V: TPS63070 buck-boost (works across the full 2S battery range)
+  - 3.3 V: ADM7172 low-noise LDO
+- **USB-C**: native USB for programming and debugging, with ESD protection (USBLC6-2P6)
+- **LED strip output**: 3.3 V to 5 V level shifter for addressable LEDs
+- **Status LEDs**: show the active power source
+- **Buttons**: RESET (EN) and BOOT (GPIO0)
 
-The BrainBoard acts as the "brain" of the system:
+## Connectors
 
-- Runs robot strategy and autonomous behavior
-- Coordinates actions with the ControlBoard
-- Processes sensor and perception data
-- Manages high-level state and mission logic
-- Supervises communication with lower-level subsystems
+| Ref | Function | Pinout |
+|-----|----------|--------|
+| J4 | USB-C | Power + USB data |
+| J5 | ControlBoard link (SPI) | CLK, CS, HANDSHAKE, MISO, MOSI, VBAT, GND |
+| J3 | LiDAR (UART) | +5 V, TX, RX, GND |
+| J2 | Debug UART0 | 3.3 V, RX, TX, GND |
+| J1 | Addressable LED strip | +5 V, DATA, GND |
 
-## Main responsibilities
+J1, J2, J3 and J5 are JST XH (2.5 mm) headers.
 
-- Central processing and robot state management
-- Strategy selection and tactical decision-making
-- Sensor data acquisition and interpretation
-- Command generation for motion and actuator tasks
-- Supervisory logic and safety coordination
+## Repository content
 
-## Hardware focus
+- `PamisBrainBoard/`: Altium Designer project (schematics, PCB, libraries)
+- `Order_files_PamisBrainBoard/`: manufacturing files
 
-This board is intended to be built around the ESP32 WROOM S3 platform and designed in KiCad, with the interfaces required for a modern competition robot architecture.
+## Manufacturing (JLCPCB)
 
-## Relationship with the ControlBoard
+The files ready to order are in [`Order_files_PamisBrainBoard/`](Order_files_PamisBrainBoard/):
 
-The BrainBoard handles strategic logic and orchestration, while the ControlBoard handles direct motion execution, actuator control, drive systems, and power distribution.
+| File | Content |
+|------|---------|
+| `Project Outputs for PamisBrainBoard.zip` | Gerber and drill files |
+| `Bill of Materials JLC-PamisBrainBoard(Variant of PamisBrainBoard JLC).xlsx` | BOM (JLC variant) with LCSC part numbers |
+| `CPL_JLC.csv` | Pick and place with JLCPCB rotations |
 
-## Related project
+To regenerate `CPL_JLC.csv` after running `Job1.OutJob`, run the rotation script in Altium:
+**File → Run Script → Browse → `PamisBrainBoard/JLC_CPL.PrjScr` → `MakeJlcCpl`**.
+It writes `CPL_JLC.csv` to `Project Outputs for PamisBrainBoard/Pick Place/` with the JLCPCB rotation offsets applied (U3/U4/U5 +270°, Q1/U2/J5 +180°, resistors +90°).
 
-- `../ControlBoard/` — drive control, actuator management, and power electronics
-- `../README.md` — repository overview
+## Related
+
+- [`../ControlBoard/`](../ControlBoard/): motor control, actuators, and power electronics
+- [`../README.md`](../README.md): repository overview
 
 ## Status
 

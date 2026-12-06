@@ -44,6 +44,7 @@ CrossRefPorts=3
 CrossRefCrossSheets=1
 CrossRefSheetEntries=0
 CrossRefFollowFromMainSettings=1
+CurrentVariant=Variant of PamisBrainBoard JLC
 
 [Preferences]
 PrefsVaultGUID=
@@ -236,207 +237,252 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
 
+[ProjectVariant1]
+UniqueId=3519cfab-9419-43da-a4e7-2869c645fd0f
+Description=Variant of PamisBrainBoard JLC
+AllowFabrication=0
+ParameterCount=0
+VariationCount=13
+Variation1=Designator=J1|UniqueId=\IOHZMFNW\PDBQSBAN|Kind=1|AlternatePart=
+Variation2=Designator=J2|UniqueId=\IOHZMFNW\YFXOHNUT|Kind=1|AlternatePart=
+Variation3=Designator=J3|UniqueId=\IOHZMFNW\PXDTLHPB|Kind=1|AlternatePart=
+Variation4=Designator=TP2|UniqueId=\CVTYOMSI\BRPPEGYY|Kind=1|AlternatePart=
+Variation5=Designator=TP3|UniqueId=\CVTYOMSI\BEJKBPCA|Kind=1|AlternatePart=
+Variation6=Designator=TP4|UniqueId=\CVTYOMSI\VAGFQHXG|Kind=1|AlternatePart=
+Variation7=Designator=JP1|UniqueId=\CVTYOMSI\VRDSRZAO|Kind=1|AlternatePart=
+Variation8=Designator=JP2|UniqueId=\CVTYOMSI\PPPHNKPW|Kind=1|AlternatePart=
+Variation9=Designator=JP3|UniqueId=\CVTYOMSI\DPWGJZHH|Kind=1|AlternatePart=
+Variation10=Designator=FM2|UniqueId=\BMMWISXI|Kind=1|AlternatePart=
+Variation11=Designator=FM1|UniqueId=\JCSTQYEJ|Kind=1|AlternatePart=
+Variation12=Designator=J5|UniqueId=\CMIJYLEL|Kind=1|AlternatePart=
+Variation13=Designator=TP1|UniqueId=\IOHZMFNW\JIGFOHPL|Kind=1|AlternatePart=
+ParamVariationCount=0
+
 [GeneratedDocument1]
 DocumentPath=Project Outputs for PamisBrainBoard\BOM\Bill of Materials-PamisBrainBoard.xlsx
 DItemRevisionGUID=
 
 [GeneratedDocument2]
-DocumentPath=Project Outputs for PamisBrainBoard\BOM\Copy of Bill of Materials-PamisBrainBoard.xlsx
+DocumentPath=Project Outputs for PamisBrainBoard\BOM\Bill of Materials Detailed-PamisBrainBoard(Variant of PamisBrainBoard JLC).xlsx
 DItemRevisionGUID=
 
 [GeneratedDocument3]
-DocumentPath=Project Outputs for PamisBrainBoard\Design Rule Check - PCB_BrainBoard.html
+DocumentPath=Project Outputs for PamisBrainBoard\BOM\Bill of Materials JLC-PamisBrainBoard(Variant of PamisBrainBoard JLC).xlsx
 DItemRevisionGUID=
 
 [GeneratedDocument4]
-DocumentPath=Project Outputs for PamisBrainBoard\NC Drill\PCB_BrainBoard-RoundHoles.TXT
+DocumentPath=Project Outputs for PamisBrainBoard\BOM\Copy of Bill of Materials-PamisBrainBoard(Variant of PamisBrainBoard JLC).csv
 DItemRevisionGUID=
 
 [GeneratedDocument5]
-DocumentPath=Project Outputs for PamisBrainBoard\NC Drill\PCB_BrainBoard-SlotHoles.TXT
+DocumentPath=Project Outputs for PamisBrainBoard\BOM\Copy of Bill of Materials-PamisBrainBoard.xlsx
 DItemRevisionGUID=
 
 [GeneratedDocument6]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.1
+DocumentPath=Project Outputs for PamisBrainBoard\BOM\Copy of Copy of Bill of Materials-PamisBrainBoard.csv
 DItemRevisionGUID=
 
 [GeneratedDocument7]
-DocumentPath=Project Outputs for PamisBrainBoard\NC Drill\PCB_BrainBoard.DRR
+DocumentPath=Project Outputs for PamisBrainBoard\Design Rule Check - PCB_BrainBoard.html
 DItemRevisionGUID=
 
 [GeneratedDocument8]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.EXTREP
+DocumentPath=Project Outputs for PamisBrainBoard\PamisBrainBoard.NET
 DItemRevisionGUID=
 
 [GeneratedDocument9]
-DocumentPath=Project Outputs for PamisBrainBoard\PCB_BrainBoard.EXTREP
+DocumentPath=Project Outputs for PamisBrainBoard\NC Drill\PCB_BrainBoard-RoundHoles.TXT
 DItemRevisionGUID=
 
 [GeneratedDocument10]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GBL
+DocumentPath=Project Outputs for PamisBrainBoard\NC Drill\PCB_BrainBoard-SlotHoles.TXT
 DItemRevisionGUID=
 
 [GeneratedDocument11]
-DocumentPath=Project Outputs for PamisBrainBoard\PCB_BrainBoard.GBL
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.1
 DItemRevisionGUID=
 
 [GeneratedDocument12]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GBO
+DocumentPath=Project Outputs for PamisBrainBoard\NC Drill\PCB_BrainBoard.DRR
 DItemRevisionGUID=
 
 [GeneratedDocument13]
-DocumentPath=Project Outputs for PamisBrainBoard\PCB_BrainBoard.GBO
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.EXTREP
 DItemRevisionGUID=
 
 [GeneratedDocument14]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GBP
+DocumentPath=Project Outputs for PamisBrainBoard\PCB_BrainBoard.EXTREP
 DItemRevisionGUID=
 
 [GeneratedDocument15]
-DocumentPath=Project Outputs for PamisBrainBoard\PCB_BrainBoard.GBP
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GBL
 DItemRevisionGUID=
 
 [GeneratedDocument16]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GBS
+DocumentPath=Project Outputs for PamisBrainBoard\PCB_BrainBoard.GBL
 DItemRevisionGUID=
 
 [GeneratedDocument17]
-DocumentPath=Project Outputs for PamisBrainBoard\PCB_BrainBoard.GBS
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GBO
 DItemRevisionGUID=
 
 [GeneratedDocument18]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GD1
+DocumentPath=Project Outputs for PamisBrainBoard\PCB_BrainBoard.GBO
 DItemRevisionGUID=
 
 [GeneratedDocument19]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GG1
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GBP
 DItemRevisionGUID=
 
 [GeneratedDocument20]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GKO
+DocumentPath=Project Outputs for PamisBrainBoard\PCB_BrainBoard.GBP
 DItemRevisionGUID=
 
 [GeneratedDocument21]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GM
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GBS
 DItemRevisionGUID=
 
 [GeneratedDocument22]
-DocumentPath=Project Outputs for PamisBrainBoard\PCB_BrainBoard.GM
+DocumentPath=Project Outputs for PamisBrainBoard\PCB_BrainBoard.GBS
 DItemRevisionGUID=
 
 [GeneratedDocument23]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GM1
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GD1
 DItemRevisionGUID=
 
 [GeneratedDocument24]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GM2
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GG1
 DItemRevisionGUID=
 
 [GeneratedDocument25]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GM3
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GKO
 DItemRevisionGUID=
 
 [GeneratedDocument26]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GM9
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GM
 DItemRevisionGUID=
 
 [GeneratedDocument27]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GM10
+DocumentPath=Project Outputs for PamisBrainBoard\PCB_BrainBoard.GM
 DItemRevisionGUID=
 
 [GeneratedDocument28]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GM11
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GM1
 DItemRevisionGUID=
 
 [GeneratedDocument29]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GM12
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GM2
 DItemRevisionGUID=
 
 [GeneratedDocument30]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GM13
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GM3
 DItemRevisionGUID=
 
 [GeneratedDocument31]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GM14
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GM9
 DItemRevisionGUID=
 
 [GeneratedDocument32]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GM15
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GM10
 DItemRevisionGUID=
 
 [GeneratedDocument33]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GM16
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GM11
 DItemRevisionGUID=
 
 [GeneratedDocument34]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GM17
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GM12
 DItemRevisionGUID=
 
 [GeneratedDocument35]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GM18
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GM13
 DItemRevisionGUID=
 
 [GeneratedDocument36]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GML
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GM14
 DItemRevisionGUID=
 
 [GeneratedDocument37]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GPB
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GM15
 DItemRevisionGUID=
 
 [GeneratedDocument38]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GPT
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GM16
 DItemRevisionGUID=
 
 [GeneratedDocument39]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GTL
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GM17
 DItemRevisionGUID=
 
 [GeneratedDocument40]
-DocumentPath=Project Outputs for PamisBrainBoard\PCB_BrainBoard.GTL
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GM18
 DItemRevisionGUID=
 
 [GeneratedDocument41]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GTO
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GML
 DItemRevisionGUID=
 
 [GeneratedDocument42]
-DocumentPath=Project Outputs for PamisBrainBoard\PCB_BrainBoard.GTO
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GPB
 DItemRevisionGUID=
 
 [GeneratedDocument43]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GTP
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GPT
 DItemRevisionGUID=
 
 [GeneratedDocument44]
-DocumentPath=Project Outputs for PamisBrainBoard\PCB_BrainBoard.GTP
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GTL
 DItemRevisionGUID=
 
 [GeneratedDocument45]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GTS
+DocumentPath=Project Outputs for PamisBrainBoard\PCB_BrainBoard.GTL
 DItemRevisionGUID=
 
 [GeneratedDocument46]
-DocumentPath=Project Outputs for PamisBrainBoard\PCB_BrainBoard.GTS
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GTO
 DItemRevisionGUID=
 
 [GeneratedDocument47]
-DocumentPath=Project Outputs for PamisBrainBoard\NC Drill\PCB_BrainBoard.LDP
+DocumentPath=Project Outputs for PamisBrainBoard\PCB_BrainBoard.GTO
 DItemRevisionGUID=
 
 [GeneratedDocument48]
-DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.REP
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GTP
 DItemRevisionGUID=
 
 [GeneratedDocument49]
-DocumentPath=Project Outputs for PamisBrainBoard\PCB_BrainBoard.REP
+DocumentPath=Project Outputs for PamisBrainBoard\PCB_BrainBoard.GTP
 DItemRevisionGUID=
 
 [GeneratedDocument50]
-DocumentPath=Project Outputs for PamisBrainBoard\Pick Place\Pick Place for PCB_BrainBoard.csv
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.GTS
 DItemRevisionGUID=
 
 [GeneratedDocument51]
+DocumentPath=Project Outputs for PamisBrainBoard\PCB_BrainBoard.GTS
+DItemRevisionGUID=
+
+[GeneratedDocument52]
+DocumentPath=Project Outputs for PamisBrainBoard\NC Drill\PCB_BrainBoard.LDP
+DItemRevisionGUID=
+
+[GeneratedDocument53]
+DocumentPath=Project Outputs for PamisBrainBoard\Gerber\PCB_BrainBoard.REP
+DItemRevisionGUID=
+
+[GeneratedDocument54]
+DocumentPath=Project Outputs for PamisBrainBoard\PCB_BrainBoard.REP
+DItemRevisionGUID=
+
+[GeneratedDocument55]
+DocumentPath=Project Outputs for PamisBrainBoard\Pick Place\Pick Place for PCB_BrainBoard(Variant of PamisBrainBoard JLC).csv
+DItemRevisionGUID=
+
+[GeneratedDocument56]
+DocumentPath=Project Outputs for PamisBrainBoard\Pick Place\Pick Place for PCB_BrainBoard.csv
+DItemRevisionGUID=
+
+[GeneratedDocument57]
 DocumentPath=Project Outputs for PamisBrainBoard\Pick Place\Pick Place for PCB_BrainBoard.txt
 DItemRevisionGUID=
 
@@ -525,6 +571,10 @@ OutputName14=Protel
 OutputDocumentPath14=
 OutputVariantName14=
 OutputDefault14=0
+Configuration14_Name1=ForceUpdateSettings
+Configuration14_Item1=False
+Configuration14_Name2=OutputConfigurationParameter1
+Configuration14_Item2=NetlistVersion=0|Record=ProtelNetlistView|DocumentPath=[Project]
 OutputType15=RacalNetlist
 OutputName15=Racal Netlist
 OutputDocumentPath15=
