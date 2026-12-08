@@ -2,124 +2,114 @@
 FileName = PCB_BrainBoard.GBR
 AutoAperture = True
 *************************************************************
-Generating : Dielectric 1
-      File : PCB_BrainBoard.1
+Generating : Top Layer
+      File : PCB_BrainBoard.GTL
 
-    Adding Layer      : Dielectric 1
-
-
-Used DCodes :
-*************************************************************
-
-*************************************************************
-Generating : Multi-Layer
-      File : PCB_BrainBoard.GML
+    Adding Layer      : Top Layer
 
     Adding Layer      : Multi-Layer
 
 
 Used DCodes :
+    D10
+    D15
+    D41
+    D42
+    D43
+    D44
+    D45
+    D46
+    D47
+    D48
+    D49
+    D50
+    D51
+    D52
+    D54
+    D55
+    D56
+    D57
+    D58
+    D59
+    D60
+    D61
+    D62
+    D63
+    D64
+    D65
     D67
     D68
     D69
     D70
     D71
     D72
+    D73
+    D74
+    D75
+    D76
+    D77
+    D78
+    D79
+    D80
+    D81
+    D82
+    D83
     D84
 *************************************************************
 
 *************************************************************
-Generating : Mechanical 8
-      File : PCB_BrainBoard.GM8
+Generating : Bottom Layer
+      File : PCB_BrainBoard.GBL
 
-    Adding Layer      : Mechanical 8
+    Adding Layer      : Bottom Layer
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D15
+    D60
+    D67
+    D68
+    D69
+    D70
+    D71
+    D72
+    D73
+    D74
+    D75
+    D79
+    D80
+    D81
+    D82
+    D84
+*************************************************************
+
+*************************************************************
+Generating : Bottom Assembly
+      File : PCB_BrainBoard.GM10
+
+    Adding Layer      : Bottom Assembly
 
 
 Used DCodes :
 *************************************************************
 
 *************************************************************
-Generating : Mechanical 7
-      File : PCB_BrainBoard.GM7
+Generating : Top Designator
+      File : PCB_BrainBoard.GM11
 
-    Adding Layer      : Mechanical 7
-
-
-Used DCodes :
-*************************************************************
-
-*************************************************************
-Generating : Mechanical 6
-      File : PCB_BrainBoard.GM6
-
-    Adding Layer      : Mechanical 6
+    Adding Layer      : Top Designator
 
 
 Used DCodes :
 *************************************************************
 
 *************************************************************
-Generating : Mechanical 4
-      File : PCB_BrainBoard.GM4
+Generating : Bottom Designator
+      File : PCB_BrainBoard.GM12
 
-    Adding Layer      : Mechanical 4
-
-
-Used DCodes :
-*************************************************************
-
-*************************************************************
-Generating : Bottom Component Center
-      File : PCB_BrainBoard.GM18
-
-    Adding Layer      : Bottom Component Center
-
-
-Used DCodes :
-*************************************************************
-
-*************************************************************
-Generating : Top Component Center
-      File : PCB_BrainBoard.GM17
-
-    Adding Layer      : Top Component Center
-
-
-Used DCodes :
-    D85
-    D88
-*************************************************************
-
-*************************************************************
-Generating : Bottom Courtyard
-      File : PCB_BrainBoard.GM16
-
-    Adding Layer      : Bottom Courtyard
-
-
-Used DCodes :
-*************************************************************
-
-*************************************************************
-Generating : Top Courtyard
-      File : PCB_BrainBoard.GM15
-
-    Adding Layer      : Top Courtyard
-
-
-Used DCodes :
-    D12
-    D85
-    D87
-    D88
-    D89
-*************************************************************
-
-*************************************************************
-Generating : Bottom 3D Body
-      File : PCB_BrainBoard.GM14
-
-    Adding Layer      : Bottom 3D Body
+    Adding Layer      : Bottom Designator
 
 
 Used DCodes :
@@ -137,100 +127,70 @@ Used DCodes :
     D11
     D12
     D13
-    D17
+    D16
     D85
     D86
 *************************************************************
 
 *************************************************************
-Generating : Bottom Designator
-      File : PCB_BrainBoard.GM12
+Generating : Bottom Overlay
+      File : PCB_BrainBoard.GBO
 
-    Adding Layer      : Bottom Designator
-
-
-Used DCodes :
-*************************************************************
-
-*************************************************************
-Generating : Top Designator
-      File : PCB_BrainBoard.GM11
-
-    Adding Layer      : Top Designator
+    Adding Layer      : Bottom Overlay
 
 
 Used DCodes :
 *************************************************************
 
 *************************************************************
-Generating : Bottom Assembly
-      File : PCB_BrainBoard.GM10
+Generating : Top Solder
+      File : PCB_BrainBoard.GTS
 
-    Adding Layer      : Bottom Assembly
+    Adding Layer      : Top Solder
 
+    Adding Layer      : Top Layer
 
-Used DCodes :
-*************************************************************
-
-*************************************************************
-Generating : Top Assembly
-      File : PCB_BrainBoard.GM9
-
-    Adding Layer      : Top Assembly
+    Adding Layer      : Multi-Layer
 
 
 Used DCodes :
-    D12
-    D85
+    D41
+    D42
+    D43
+    D44
+    D45
+    D46
+    D48
+    D49
+    D50
+    D52
+    D54
+    D55
+    D56
+    D57
+    D60
+    D61
+    D62
+    D63
+    D64
+    D65
+    D66
+    D67
+    D68
+    D69
+    D70
+    D71
+    D72
+    D73
+    D74
+    D75
 *************************************************************
 
 *************************************************************
-Generating : Bottom Component Outline
-      File : PCB_BrainBoard.GM3
+Generating : Bottom Solder
+      File : PCB_BrainBoard.GBS
 
-    Adding Layer      : Bottom Component Outline
-
-
-Used DCodes :
-*************************************************************
-
-*************************************************************
-Generating : Top Component Outline
-      File : PCB_BrainBoard.GM2
-
-    Adding Layer      : Top Component Outline
-
-
-Used DCodes :
-    D85
-*************************************************************
-
-*************************************************************
-Generating : Mechanical 1
-      File : PCB_BrainBoard.GM1
-
-    Adding Layer      : Mechanical 1
-
-
-Used DCodes :
-*************************************************************
-
-*************************************************************
-Generating : Keep-Out Layer
-      File : PCB_BrainBoard.GKO
-
-    Adding Layer      : Keep-Out Layer
-
-
-Used DCodes :
-    D11
-*************************************************************
-
-*************************************************************
-Generating : Bottom Paste
-      File : PCB_BrainBoard.GBP
-
-    Adding Layer      : Bottom Paste
+    Adding Layer      : Bottom Solder
 
     Adding Layer      : Bottom Layer
 
@@ -238,6 +198,16 @@ Generating : Bottom Paste
 
 
 Used DCodes :
+    D60
+    D67
+    D68
+    D69
+    D70
+    D71
+    D72
+    D73
+    D74
+    D75
 *************************************************************
 
 *************************************************************
@@ -279,10 +249,10 @@ Used DCodes :
 *************************************************************
 
 *************************************************************
-Generating : Bottom Solder
-      File : PCB_BrainBoard.GBS
+Generating : Bottom Paste
+      File : PCB_BrainBoard.GBP
 
-    Adding Layer      : Bottom Solder
+    Adding Layer      : Bottom Paste
 
     Adding Layer      : Bottom Layer
 
@@ -290,67 +260,92 @@ Generating : Bottom Solder
 
 
 Used DCodes :
-    D60
-    D67
-    D68
-    D69
-    D70
-    D71
-    D72
-    D73
-    D74
-    D75
 *************************************************************
 
 *************************************************************
-Generating : Top Solder
-      File : PCB_BrainBoard.GTS
+Generating : Keep-Out Layer
+      File : PCB_BrainBoard.GKO
 
-    Adding Layer      : Top Solder
-
-    Adding Layer      : Top Layer
-
-    Adding Layer      : Multi-Layer
+    Adding Layer      : Keep-Out Layer
 
 
 Used DCodes :
-    D41
-    D42
-    D43
-    D44
-    D45
-    D48
-    D50
-    D51
-    D52
-    D53
-    D54
-    D55
-    D56
-    D57
-    D60
-    D61
-    D62
-    D63
-    D64
-    D65
-    D66
-    D67
-    D68
-    D69
-    D70
-    D71
-    D72
-    D73
-    D74
-    D75
+    D12
 *************************************************************
 
 *************************************************************
-Generating : Bottom Overlay
-      File : PCB_BrainBoard.GBO
+Generating : Mechanical 1
+      File : PCB_BrainBoard.GM1
 
-    Adding Layer      : Bottom Overlay
+    Adding Layer      : Mechanical 1
+
+
+Used DCodes :
+*************************************************************
+
+*************************************************************
+Generating : Top Component Outline
+      File : PCB_BrainBoard.GM2
+
+    Adding Layer      : Top Component Outline
+
+
+Used DCodes :
+    D85
+*************************************************************
+
+*************************************************************
+Generating : Bottom Component Outline
+      File : PCB_BrainBoard.GM3
+
+    Adding Layer      : Bottom Component Outline
+
+
+Used DCodes :
+*************************************************************
+
+*************************************************************
+Generating : Top Assembly
+      File : PCB_BrainBoard.GM9
+
+    Adding Layer      : Top Assembly
+
+
+Used DCodes :
+    D10
+    D85
+*************************************************************
+
+*************************************************************
+Generating : Bottom 3D Body
+      File : PCB_BrainBoard.GM14
+
+    Adding Layer      : Bottom 3D Body
+
+
+Used DCodes :
+*************************************************************
+
+*************************************************************
+Generating : Top Courtyard
+      File : PCB_BrainBoard.GM15
+
+    Adding Layer      : Top Courtyard
+
+
+Used DCodes :
+    D10
+    D85
+    D87
+    D88
+    D89
+*************************************************************
+
+*************************************************************
+Generating : Bottom Courtyard
+      File : PCB_BrainBoard.GM16
+
+    Adding Layer      : Bottom Courtyard
 
 
 Used DCodes :
@@ -398,6 +393,75 @@ Used DCodes :
 *************************************************************
 
 *************************************************************
+Generating : Bottom Component Center
+      File : PCB_BrainBoard.GM18
+
+    Adding Layer      : Bottom Component Center
+
+
+Used DCodes :
+*************************************************************
+
+*************************************************************
+Generating : Multi-Layer
+      File : PCB_BrainBoard.GML
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D67
+    D68
+    D69
+    D70
+    D71
+    D72
+    D84
+*************************************************************
+
+*************************************************************
+Generating : Mechanical 4
+      File : PCB_BrainBoard.GM4
+
+    Adding Layer      : Mechanical 4
+
+
+Used DCodes :
+*************************************************************
+
+*************************************************************
+Generating : Mechanical 8
+      File : PCB_BrainBoard.GM8
+
+    Adding Layer      : Mechanical 8
+
+
+Used DCodes :
+*************************************************************
+
+*************************************************************
+Generating : Top Component Center
+      File : PCB_BrainBoard.GM17
+
+    Adding Layer      : Top Component Center
+
+
+Used DCodes :
+    D85
+    D87
+*************************************************************
+
+*************************************************************
+Generating : Dielectric 1
+      File : PCB_BrainBoard.1
+
+    Adding Layer      : Dielectric 1
+
+
+Used DCodes :
+*************************************************************
+
+*************************************************************
 Generating : Top Pad Master
       File : PCB_BrainBoard.GPT
 
@@ -413,12 +477,12 @@ Used DCodes :
     D44
     D45
     D46
+    D47
     D48
     D49
     D50
     D51
     D52
-    D53
     D54
     D55
     D56
@@ -463,87 +527,23 @@ Used DCodes :
 *************************************************************
 
 *************************************************************
-Generating : Bottom Layer
-      File : PCB_BrainBoard.GBL
+Generating : Mechanical 6
+      File : PCB_BrainBoard.GM6
 
-    Adding Layer      : Bottom Layer
-
-    Adding Layer      : Multi-Layer
+    Adding Layer      : Mechanical 6
 
 
 Used DCodes :
-    D15
-    D60
-    D67
-    D68
-    D69
-    D70
-    D71
-    D72
-    D73
-    D74
-    D75
-    D79
-    D80
-    D81
-    D82
-    D84
 *************************************************************
 
 *************************************************************
-Generating : Top Layer
-      File : PCB_BrainBoard.GTL
+Generating : Mechanical 7
+      File : PCB_BrainBoard.GM7
 
-    Adding Layer      : Top Layer
-
-    Adding Layer      : Multi-Layer
+    Adding Layer      : Mechanical 7
 
 
 Used DCodes :
-    D12
-    D15
-    D41
-    D42
-    D43
-    D44
-    D45
-    D46
-    D48
-    D49
-    D50
-    D51
-    D52
-    D53
-    D54
-    D55
-    D56
-    D57
-    D58
-    D59
-    D60
-    D61
-    D62
-    D63
-    D64
-    D65
-    D67
-    D68
-    D69
-    D70
-    D71
-    D72
-    D73
-    D74
-    D75
-    D76
-    D77
-    D78
-    D79
-    D80
-    D81
-    D82
-    D83
-    D84
 *************************************************************
 
 *************************************************************
@@ -556,7 +556,7 @@ Generating : Drill Drawing
 
 
 Used DCodes :
-    D17
+    D16
     D90
 *************************************************************
 
@@ -570,7 +570,7 @@ Generating : Drill Guide
 
 
 Used DCodes :
-    D17
+    D16
 *************************************************************
 
 *************************************************************

@@ -1,7 +1,7 @@
 Protel Design System Design Rule Check
 PCB File : C:\Users\catal\Desktop\PamisBrainBoard\PCB_BrainBoard.PcbDoc
-Date     : 06/12/2026
-Time     : 20:22:17
+Date     : 08/12/2026
+Time     : 22:07:15
 
 Processing Rule : Clearance Constraint (Gap=0.127mm) (InComponent('U3')),(All)
 Rule Violations :0
